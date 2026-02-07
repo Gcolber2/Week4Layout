@@ -1,0 +1,48 @@
+/* For the page's shape to look more orderly */
+* {
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Courier New;
+	margin: 0;
+}
+
+h1 {
+	background-color: DarkGoldenRod;
+	color: Black;
+	padding: 30px;
+	text-align: center;
+	margin: 0;
+}
+/* I chose Flexbox for this as it seems fitting for the simpler layout i'm going for here. */
+.navigation {
+	display: flex;
+	background-color:gainsboro;
+}
+.navigation-links {
+	text-align: center;
+}
+
+.container {
+	display: flex;
+	flex-wrap: wrap;
+	text-align: center;
+}
+
+.sidebar {
+	flex: 20%;
+	background-color: Chartreuse;
+	padding: 2px;
+}
+
+.content {
+	flex: 80%;
+	background-color: AntiqueWhite;
+}
+
+footer {
+	padding: 10px;
+	text-align:left;
+	background-color:gainsboro;
+}
